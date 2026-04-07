@@ -1,1 +1,0 @@
-for dataset use the above link:Kaggle – Ultrasound Nerve Segmentation
